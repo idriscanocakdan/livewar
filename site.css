@@ -1,0 +1,18 @@
+:root{--zemin:#6d3cf0;--kart:#fff;--yazi:#1b1440;--yazi2:#463d6b;--sari:#ffd23f;--cizgi:#ddd6f3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--yazi)}
+main{max-width:800px;margin:0 auto;padding:20px 16px 60px}
+a{color:#5b2bd9}
+.geri,.dil a{color:#fff;text-decoration:none;font-weight:700}
+.geri{display:inline-block;margin:4px 0 10px;font-size:18px}
+.dil{color:#fff;margin-bottom:12px}
+article{background:var(--kart);border-radius:20px;padding:28px 22px;margin-bottom:18px}
+h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+h2{font-size:18px;margin:24px 0 8px}
+p,li{color:var(--yazi2)}
+.meta{font-size:13.5px;color:#7a7299;margin:0 0 18px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{border:1px solid var(--cizgi);padding:8px 10px;text-align:left;vertical-align:top}
+.vitrin{text-align:center;color:#fff;padding:40px 10px 20px}
+.vitrin h1{font-size:54px;color:var(--sari);text-shadow:0 4px 0 #1b1440;margin:0}
+.vitrin p{color:#fff;font-size:19px}
